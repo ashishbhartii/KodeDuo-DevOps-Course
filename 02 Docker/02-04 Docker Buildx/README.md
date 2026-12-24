@@ -12,11 +12,11 @@ We will then pull and run the same image on both AMD64 and ARM64 EC2 instances.
 
 ### 1. The Problem: Building Single-Architecture Docker Images
 
-![Docker Buildx Problem](images/docker-buildx-problem.png)
+![Docker Buildx Problem](images/01-docker-buildx-problem.png)
 
 ### 2. The Solution: Multi-Platform Docker Images Using Buildx
 
-![Docker Buildx Solution](images/docker-buildx-solution.png)
+![Docker Buildx Solution](images/02-docker-buildx-solution.png)
 
 ---
 
